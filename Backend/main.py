@@ -1,6 +1,7 @@
 from  fastapi import FastAPI
+from config import config
 
-app = FastAPI(title = "Fast API blog", version = "1.0.0")
+app = FastAPI(title = config.PROJECT_NAME, version = config.PROJECT_VERSION)
 
 
 @app.get("/")
